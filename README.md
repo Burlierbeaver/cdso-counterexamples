@@ -7,9 +7,9 @@ This repository contains the paper **"Counterexamples to Two Extremal Claims for
 In the concluding remarks of A. M. Albalahi, S. Das, A. Ali, J. Barman and A. E. Hamza, *On the hyperbolic Sombor index and its counterpart* ([arXiv:2510.24809](https://arxiv.org/abs/2510.24809)), two statements are made about connected graphs of order $n$ and cyclomatic number $\ell$:
 
 - **Statement A.** A graph minimising $\mathrm{CDSO}$ has a vertex adjacent to all other vertices.
-- **Statement B.** For $\ell \ge 2$, the minimum and maximum degrees of a graph maximising $\mathrm{CDSO}$ lie in $\{2,3\}$.
+- **Statement B.** For $\ell \ge 2$, the minimum and maximum degrees of a graph maximising $\mathrm{CDSO}$ lie in $\lbrace 2,3\rbrace $.
 
-Here $\mathrm{CDSO}(G)=\sum_{uv\in E(G)}\sqrt{d(u)^2+d(v)^2}\,/\max\{d(u),d(v)\}$.
+Here $\mathrm{CDSO}(G)=\sum_{uv\in E(G)}\sqrt{d(u)^2+d(v)^2}/\max\lbrace d(u),d(v)\rbrace $.
 
 The paper proves that both statements are false for infinitely many orders:
 
